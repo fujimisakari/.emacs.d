@@ -1,4 +1,4 @@
-;; sdic.el ---- -*- Emacs-Lisp -*- Program to view dictionary.
+;; sdic.el ---- -*- mode: Emacs-Lisp; lexical-binding: nil -*- Program to view dictionary.
 ;; $Id: sdic.el.in,v 2.27 2002/07/02 11:17:46 tsuchiya Exp $
 
 ;; Copyright (C) 1998,99 TSUCHIYA Masatoshi <tsuchiya@namazu.org>

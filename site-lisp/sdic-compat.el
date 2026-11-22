@@ -1,4 +1,4 @@
-;; sdic-compat.el ---- -*- Emacs-Lisp -*- Library to search COMPAT format dictionary.
+;; sdic-compat.el ---- -*- mode: Emacs-Lisp; lexical-binding: nil -*- Library to search COMPAT format dictionary.
 ;; $Id: sdic-compat.el,v 2.5 2002/07/02 11:17:46 tsuchiya Exp $
 
 ;; Copyright (C) 1998,99 TSUCHIYA Masatoshi <tsuchiya@namazu.org>

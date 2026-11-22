@@ -1,4 +1,4 @@
-;;; sdicf.el --- Search library for SDIC format dictionary
+;;; sdicf.el --- Search library for SDIC format dictionary -*- lexical-binding: nil -*-
 ;;; $Id: sdicf.el,v 1.20 2002/07/02 11:17:46 tsuchiya Exp $
 
 ;; Copyright (C) 1999 TSUCHIYA Masatoshi <tsuchiya@namazu.org>

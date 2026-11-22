@@ -1,4 +1,4 @@
-;; sdicf-client.el ---- -*- Emacs-Lisp -*- Library to search SDIC form dictionary.
+;; sdicf-client.el ---- -*- mode: Emacs-Lisp; lexical-binding: nil -*- Library to search SDIC form dictionary.
 ;; $Id: sdicf-client.el,v 1.4 2002/07/02 11:17:46 tsuchiya Exp $
 
 ;; Copyright (C) 1998,99 TSUCHIYA Masatoshi <tsuchiya@namazu.org>
