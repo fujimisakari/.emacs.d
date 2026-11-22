@@ -8,6 +8,9 @@ import sys
 def genarate_path_for_emacs():
     text_format = '(setenv "{}" "{}")'
 
+    # Emacs 31 warns on loading an Elisp file without a lexical-binding cookie
+    print(';;; -*- lexical-binding: t -*-')
+
     # PATH
     print(text_format.format('PATH', os.environ.get('PATH')))
     print(text_format.format('GOPATH', os.environ.get('GOPATH')))
