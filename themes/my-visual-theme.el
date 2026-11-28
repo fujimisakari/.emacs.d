@@ -111,6 +111,7 @@
    ;; Others
    `(zlc-selected-completion-face ((,class (:foreground "gray7" :background "#4f57f9" :weight bold :slant normal))))
    `(vhl/default-face ((,class (:foreground "gray75" :background "#4f57f9"))))
+   `(delete-selection-replacement ((,class (:inherit nil))))
    `(highlight-indent-guides-character-face ((,class (:foreground "#4f57f9"))))
    `(highlight-indent-guides-top-character-face ((,class (:foreground "DeepSkyBlue"))))
    `(moccur-face ((,class (:background "pale green"))))
