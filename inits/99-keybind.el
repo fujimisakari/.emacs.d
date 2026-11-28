@@ -107,6 +107,7 @@
 (bind-key* "C-l C-l" 'my/highlight-symbol-at-point)          ; symbolをhighlight表示
 (bind-key "C-l C-q" 'quickrun-region)                        ; quickrun(リジョン)
 (bind-key "C-l C-f" 'moccur-grep-find)                       ; moccur-grep検索
+(bind-key "C-l C-t" 'my/go-tree)                             ; go-tree(現在のファイル,popwin表示)
 (bind-key "C-l C-." 'my/insert-arrow)                        ; → を追加
 (bind-key "C-l C-;" 'my/ai-translate-region)                 ; AI翻訳(英⇄日/自動判定,別バッファ表示)
 (bind-key "C-l C-'" 'my/ai-rewrite-region-codex)             ; AI清書(codex,その場で差し替え)
