@@ -39,9 +39,12 @@
 ;; https://www.inabamasaki.com/archives/1898
 (when (eq system-type 'darwin)
   (defun my/eisuu-key ()
-    "Emulating alphanumeric keys"
+    "macOS の入力ソースを ABC (英数) に切り替える。"
     (interactive)
-    (call-process "osascript" nil t nil "-e" "tell application \"System Events\" to key code 102"))
+    (if (executable-find "macism")
+        (call-process "macism" nil 0 nil "com.apple.keylayout.ABC")
+      (call-process "osascript" nil 0 nil "-e"
+                    "tell application \"System Events\" to key code 102")))
   ;; Mozc が起動されたら英数にする
   (add-hook 'mozc-mode-hook 'my/eisuu-key)
   ;; フレームがアクティブになった時英数にする
