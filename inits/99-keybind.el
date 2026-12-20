@@ -277,6 +277,8 @@
 ;; (bind-key "?" '(lambda () (interactive) (mozc-insert-str "？")) mozc-mode-map)
 ;; (bind-key "!" '(lambda () (interactive) (mozc-insert-str "！")) mozc-mode-map)
 (bind-key "C-h" 'delete-backward-char mozc-mode-map)
+(bind-key "C-;" 'my/mozc-half-alnum-cycle mozc-mode-map)       ; 変換待ち中: 半角英数(小文字→大文字→先頭大文字)
+(bind-key "C-'" 'my/mozc-full-alnum-cycle mozc-mode-map)       ; 変換待ち中: 全角英数(同上)
 
 ;; puml-mode
 (with-eval-after-load 'plantuml-mode
